@@ -9,7 +9,7 @@ nav: true
 
 ### Program committee memberships
 ---
-- 21st European Conference on Software Architecture (`ECSA 2027`)
+- 21st European Conference on Software Architecture (ECSA 2027)
 - 49th International Conference in Software Engineering - SRC Track (`SRC@ICSE 2027`)
 - 20th Int. Conference on Cooperative and Human Aspects of Software Engineering (`CHASE 2027`)
 - 10th International Conference on Technical Debt (`TechDebt 2027`)
